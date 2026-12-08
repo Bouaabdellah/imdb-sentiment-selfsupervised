@@ -2,7 +2,7 @@
 
 Movie review sentiment classification (positive / negative) using **self-supervised learning without neural networks**: word vectors are learned from 49,507 *unlabeled* reviews by predicting hidden words, then a classifier is trained on only **1,000 labeled reviews**.
 
-**Live demo:** <PASTE_STREAMLIT_LINK_HERE>
+**Live demo:** https://imdb-sentiment-selfsupervised-cldsnvn8gvrfoctyjwrkue.streamlit.app/
 
 ---
 
