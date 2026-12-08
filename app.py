@@ -3,7 +3,7 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-from preprocessing import clean
+from preprocessing import clean_neg, NEGATIONS
 
 MODELS = Path(__file__).resolve().parent / "models"
 
@@ -21,33 +21,30 @@ dic, clf = load_models()
 
 
 def analyze(review):
-    """Return None if no word is known, otherwise the prediction details."""
-    words = clean(review).split()
-    known = [w for w in words if w in dic]
-    if not known:
+    tokens = clean_neg(review).split()
+    items = []                                   # (display word, vector, sign)
+    for t in tokens:
+        head, _, base = t.partition("_")
+        if base and head in NEGATIONS:
+            if base in dic:
+                items.append((f"NOT {base}", dic[base], -1.0))
+        elif t in dic:
+            items.append((t, dic[t], 1.0))
+    if not items:
         return None
 
-    vecs = np.array([dic[w] for w in known])
-    x = vecs.mean(axis=0)
+    n = len(items)
+    x = sum(s * v for _, v, s in items) / n
+    score = float(clf.decision_function([x])[0])
+    confidence = 1 / (1 + np.exp(-abs(score)))
 
-    score = float(clf.decision_function([x])[0])      # > 0 means positive
-    confidence = 1 / (1 + np.exp(-abs(score)))        # rough, not a real probability
-
-    # For a linear model, score = sum(word contributions) + bias, so each
-    # word's contribution is exact: (w . vector) / number of known words.
     contrib = {}
-    for w, c in zip(known, vecs @ clf.coef_[0] / len(known)):
-        contrib[w] = contrib.get(w, 0.0) + float(c)
+    for w, v, s in items:
+        contrib[w] = contrib.get(w, 0.0) + float(s * (v @ clf.coef_[0]) / n)
 
-    return {
-        "label": "Positive" if score > 0 else "Negative",
-        "score": score,
-        "bias": float(clf.intercept_[0]),
-        "confidence": confidence,
-        "contrib": contrib,
-        "n_words": len(words),
-        "n_known": len(known),
-    }
+    return {"label": "Positive" if score > 0 else "Negative", "score": score,
+            "bias": float(clf.intercept_[0]), "confidence": confidence,
+            "contrib": contrib, "n_words": len(tokens), "n_known": n}
 
 
 EXAMPLES = {

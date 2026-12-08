@@ -1,73 +1,73 @@
 algorithm,dictionary,params,val_acc
-SVM,word_vectors_w2_a0.0001.joblib,{'C': 0.1},0.7032724352539651
-SVM,word_vectors_w2_a0.0001.joblib,{'C': 1},0.7709295322224453
-SVM,word_vectors_w2_a0.0001.joblib,{'C': 10},0.8092752459345512
-SVM,word_vectors_w2_a0.0001.joblib,{'C': 100},0.7831760690624373
-SVM,word_vectors_w2_a0.0001.joblib,{'C': 1000},0.7494479020277053
-SVM,word_vectors_w2_a1e-05.joblib,{'C': 0.1},0.7135113431037944
-SVM,word_vectors_w2_a1e-05.joblib,{'C': 1},0.7779562336880145
-SVM,word_vectors_w2_a1e-05.joblib,{'C': 10},0.8090744830355351
-SVM,word_vectors_w2_a1e-05.joblib,{'C': 100},0.7853844609516162
-SVM,word_vectors_w2_a1e-05.joblib,{'C': 1000},0.756876129291307
-SVM,word_vectors_w4_a0.0001.joblib,{'C': 0.1},0.7121060028106806
-SVM,word_vectors_w4_a0.0001.joblib,{'C': 1},0.7809676771732584
-SVM,word_vectors_w4_a0.0001.joblib,{'C': 10},0.820517968279462
-SVM,word_vectors_w4_a0.0001.joblib,{'C': 100},0.8030515960650472
-SVM,word_vectors_w4_a0.0001.joblib,{'C': 1000},0.7797630997791608
-SVM,word_vectors_w4_a1e-05.joblib,{'C': 0.1},0.7173258381851034
-SVM,word_vectors_w4_a1e-05.joblib,{'C': 1},0.7813692029712909
-SVM,word_vectors_w4_a1e-05.joblib,{'C': 10},0.8189118650873318
-SVM,word_vectors_w4_a1e-05.joblib,{'C': 100},0.7980325235896406
-SVM,word_vectors_w4_a1e-05.joblib,{'C': 1000},0.7729371612126079
-LogReg,word_vectors_w2_a0.0001.joblib,{'C': 0.1},0.6699457940172656
-LogReg,word_vectors_w2_a0.0001.joblib,{'C': 1},0.7056815900421602
-LogReg,word_vectors_w2_a0.0001.joblib,{'C': 10},0.7773539449909657
-LogReg,word_vectors_w2_a0.0001.joblib,{'C': 100},0.8120859265207789
-LogReg,word_vectors_w2_a0.0001.joblib,{'C': 1000},0.7980325235896406
-LogReg,word_vectors_w2_a1e-05.joblib,{'C': 0.1},0.6936358161011845
-LogReg,word_vectors_w2_a1e-05.joblib,{'C': 1},0.7157197349929733
-LogReg,word_vectors_w2_a1e-05.joblib,{'C': 10},0.7763501304958843
-LogReg,word_vectors_w2_a1e-05.joblib,{'C': 100},0.8098775346316001
-LogReg,word_vectors_w2_a1e-05.joblib,{'C': 1000},0.8024493073679984
-LogReg,word_vectors_w4_a0.0001.joblib,{'C': 0.1},0.6767717325838185
-LogReg,word_vectors_w4_a0.0001.joblib,{'C': 1},0.6890182694238105
-LogReg,word_vectors_w4_a0.0001.joblib,{'C': 10},0.7761493675968681
-LogReg,word_vectors_w4_a0.0001.joblib,{'C': 100},0.8179080505922506
-LogReg,word_vectors_w4_a0.0001.joblib,{'C': 1000},0.8102790604296326
-LogReg,word_vectors_w4_a1e-05.joblib,{'C': 0.1},0.6928327645051194
-LogReg,word_vectors_w4_a1e-05.joblib,{'C': 1},0.7211403332664124
-LogReg,word_vectors_w4_a1e-05.joblib,{'C': 10},0.7781569965870307
-LogReg,word_vectors_w4_a1e-05.joblib,{'C': 100},0.8199156795824132
-LogReg,word_vectors_w4_a1e-05.joblib,{'C': 1000},0.8120859265207789
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7502509536237704
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7695241919293314
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.764505119453925
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7717325838185103
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7502509536237704
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7701264806263802
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.764505119453925
-RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7717325838185103
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7490463762296727
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7596868098775347
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7606906243726159
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7626982533627785
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7490463762296727
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7594860469785184
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7606906243726159
-RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7626982533627785
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7675165629391688
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7731379241116242
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.766111222646055
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7731379241116242
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7665127484440876
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7733386870106405
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.766111222646055
-RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7731379241116242
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7440273037542662
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7606906243726159
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7570768921903233
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7626982533627785
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7436257779562336
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7608913872716322
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7570768921903233
-RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7626982533627785
+SVM,word_vectors_w2_a0.0001.joblib,{'C': 0.1},0.7410158602690223
+SVM,word_vectors_w2_a0.0001.joblib,{'C': 1},0.7906042963260389
+SVM,word_vectors_w2_a0.0001.joblib,{'C': 10},0.8106805862276651
+SVM,word_vectors_w2_a0.0001.joblib,{'C': 100},0.7950210801043968
+SVM,word_vectors_w2_a0.0001.joblib,{'C': 1000},0.7677173258381851
+SVM,word_vectors_w2_a1e-05.joblib,{'C': 0.1},0.7279662718329653
+SVM,word_vectors_w2_a1e-05.joblib,{'C': 1},0.7887974302348926
+SVM,word_vectors_w2_a1e-05.joblib,{'C': 10},0.8096767717325838
+SVM,word_vectors_w2_a1e-05.joblib,{'C': 100},0.793013451114234
+SVM,word_vectors_w2_a1e-05.joblib,{'C': 1000},0.7683196145352339
+SVM,word_vectors_w4_a0.0001.joblib,{'C': 0.1},0.7602890985745834
+SVM,word_vectors_w4_a0.0001.joblib,{'C': 1},0.7972294719935756
+SVM,word_vectors_w4_a0.0001.joblib,{'C': 10},0.825135514956836
+SVM,word_vectors_w4_a0.0001.joblib,{'C': 100},0.8068660911463561
+SVM,word_vectors_w4_a0.0001.joblib,{'C': 1000},0.7827745432644048
+SVM,word_vectors_w4_a1e-05.joblib,{'C': 0.1},0.7281670347319815
+SVM,word_vectors_w4_a1e-05.joblib,{'C': 1},0.7904035334270226
+SVM,word_vectors_w4_a1e-05.joblib,{'C': 10},0.8199156795824132
+SVM,word_vectors_w4_a1e-05.joblib,{'C': 100},0.8026500702670146
+SVM,word_vectors_w4_a1e-05.joblib,{'C': 1000},0.779160811082112
+LogReg,word_vectors_w2_a0.0001.joblib,{'C': 0.1},0.7237502509536238
+LogReg,word_vectors_w2_a0.0001.joblib,{'C': 1},0.747641035936559
+LogReg,word_vectors_w2_a0.0001.joblib,{'C': 10},0.7938165027102991
+LogReg,word_vectors_w2_a0.0001.joblib,{'C': 100},0.8106805862276651
+LogReg,word_vectors_w2_a0.0001.joblib,{'C': 1000},0.8032523589640634
+LogReg,word_vectors_w2_a1e-05.joblib,{'C': 0.1},0.7086930335274041
+LogReg,word_vectors_w2_a1e-05.joblib,{'C': 1},0.7319815298132905
+LogReg,word_vectors_w2_a1e-05.joblib,{'C': 10},0.7932142140132503
+LogReg,word_vectors_w2_a1e-05.joblib,{'C': 100},0.8114836378237301
+LogReg,word_vectors_w2_a1e-05.joblib,{'C': 1000},0.8080706685404537
+LogReg,word_vectors_w4_a0.0001.joblib,{'C': 0.1},0.7470387472395101
+LogReg,word_vectors_w4_a0.0001.joblib,{'C': 1},0.7649066452519574
+LogReg,word_vectors_w4_a0.0001.joblib,{'C': 10},0.7996386267817708
+LogReg,word_vectors_w4_a0.0001.joblib,{'C': 100},0.8245332262597872
+LogReg,word_vectors_w4_a0.0001.joblib,{'C': 1000},0.817506524794218
+LogReg,word_vectors_w4_a1e-05.joblib,{'C': 0.1},0.707086930335274
+LogReg,word_vectors_w4_a1e-05.joblib,{'C': 1},0.7327845814093555
+LogReg,word_vectors_w4_a1e-05.joblib,{'C': 10},0.7922103995181691
+LogReg,word_vectors_w4_a1e-05.joblib,{'C': 100},0.8211202569765107
+LogReg,word_vectors_w4_a1e-05.joblib,{'C': 1000},0.8132905039148766
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7739409757076893
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7833768319614535
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7811684400722746
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7805661513752259
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7733386870106405
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7823730174663722
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7811684400722746
+RandomForest,word_vectors_w2_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7805661513752259
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7582814695844208
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7723348725155591
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7677173258381851
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7763501304958843
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7586829953824533
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7709295322224453
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7679180887372014
+RandomForest,word_vectors_w2_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7763501304958843
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7779562336880145
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7843806464565348
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7765508933949006
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7889981931339088
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7781569965870307
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7847821722545674
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7765508933949006
+RandomForest,word_vectors_w4_a0.0001.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7889981931339088
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7548685003011444
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7727363983135916
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7677173258381851
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7739409757076893
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.7548685003011444
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7727363983135916
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 100}",0.7677173258381851
+RandomForest,word_vectors_w4_a1e-05.joblib,"{'max_depth': 20, 'min_samples_leaf': 3, 'n_estimators': 300}",0.7739409757076893
